@@ -132,7 +132,7 @@
           <div class="section-header" style="margin-bottom:var(--space-6)">
             <p class="section-label">Service Area</p>
             <h3 style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:700;text-transform:uppercase;letter-spacing:.02em;color:var(--color-text);line-height:1.1;">Active in Tennessee</h3>
-            <p class="section-sub" style="margin-top:var(--space-2);max-width:56ch;font-size:var(--text-sm);">OGC Industries is currently serving Nashville, TN. Additional markets are TBA.</p>
+            <p class="section-sub" style="margin-top:var(--space-2);max-width:56ch;font-size:var(--text-sm);">OGC Industries is currently serving Nashville, TN.</p>
           </div>
 
           <div class="tn-map-card">
@@ -351,8 +351,6 @@
 .tn-project-city { font-size: var(--text-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--color-primary); text-align: left; }
 .tn-project-title { font-family: var(--font-display); font-size: var(--text-lg); font-weight: 700; text-transform: uppercase; letter-spacing: .02em; color: var(--color-text); line-height: 1.1; text-align: left; }
 .tn-project-detail { font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.6; text-align: left; }
-.tn-project-card.is-placeholder { border-style: dashed; opacity: .82; }
-
 @media (max-width: 780px) {
   .tn-map-grid { grid-template-columns: 1fr; height: auto; }
   .tn-map-card { height: auto; max-height: none; }
@@ -424,7 +422,7 @@
         projectGrid.innerHTML = '';
         projects.forEach(function (p) {
           var card = document.createElement('article');
-          card.className = 'tn-project-card' + (p.project === 'TBA' ? ' is-placeholder' : '');
+          card.className = 'tn-project-card';
           card.innerHTML = '<div class="tn-project-city">' + p.city + '</div><div class="tn-project-title">' + p.project + '</div><div class="tn-project-detail">' + p.detail + '</div>';
           projectGrid.appendChild(card);
         });
