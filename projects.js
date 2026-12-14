@@ -13,10 +13,5 @@ window.OGCProjectData = [
     city: "Hendersonville",
     project: "Commercial Tenant Improvement",
     detail: "Demolish existing electrical equipment, full electrical build-out for a bookstore and bar, lighting and controls, and power for kitchen and bar equipment."
-  },
-  {
-    city: "TBA",
-    project: "TBA",
-    detail: "To be announced."
   }
 ];
